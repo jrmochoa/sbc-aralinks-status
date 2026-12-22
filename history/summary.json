@@ -77,17 +77,17 @@
     "url": "https://sbcgs2.aralinks.net",
     "icon": "https://icons.duckduckgo.com/ip3/sbcgs2.aralinks.net.ico",
     "slug": "sbc-gs-2",
-    "status": "up",
+    "status": "down",
     "uptime": "98.57%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "96.39%",
     "uptimeMonth": "99.17%",
     "uptimeYear": "98.57%",
-    "time": 1807,
-    "timeDay": 1848,
-    "timeWeek": 1785,
-    "timeMonth": 1807,
-    "timeYear": 1807,
+    "time": 1799,
+    "timeDay": 1211,
+    "timeWeek": 1664,
+    "timeMonth": 1768,
+    "timeYear": 1799,
     "dailyMinutesDown": {
       "2026-07-31": 189,
       "2026-08-18": 139,
@@ -95,7 +95,8 @@
       "2026-09-19": 518,
       "2026-09-29": 395,
       "2026-10-27": 598,
-      "2026-12-17": 364
+      "2026-12-17": 364,
+      "2026-12-22": 0
     }
   },
   {
