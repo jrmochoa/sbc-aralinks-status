@@ -4,12 +4,12 @@
     "url": "https://sbcjhs1.aralinks.net",
     "icon": "https://icons.duckduckgo.com/ip3/sbcjhs1.aralinks.net.ico",
     "slug": "sbc-jhs-1",
-    "status": "up",
-    "uptime": "98.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.25%",
-    "uptimeMonth": "99.14%",
-    "uptimeYear": "98.92%",
+    "status": "down",
+    "uptime": "98.91%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "96.06%",
+    "uptimeMonth": "99.09%",
+    "uptimeYear": "98.91%",
     "time": 1930,
     "timeDay": 1670,
     "timeWeek": 1839,
@@ -23,7 +23,8 @@
       "2026-09-20": 29,
       "2026-09-19": 62,
       "2026-10-27": 612,
-      "2026-12-17": 378
+      "2026-12-17": 378,
+      "2026-12-23": 20
     }
   },
   {
@@ -31,12 +32,12 @@
     "url": "https://sbcjhs2.aralinks.net",
     "icon": "https://icons.duckduckgo.com/ip3/sbcjhs2.aralinks.net.ico",
     "slug": "sbc-jhs-2",
-    "status": "up",
-    "uptime": "99.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.30%",
-    "uptimeMonth": "99.15%",
-    "uptimeYear": "99.07%",
+    "status": "down",
+    "uptime": "99.06%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "96.15%",
+    "uptimeMonth": "99.11%",
+    "uptimeYear": "99.06%",
     "time": 1819,
     "timeDay": 1720,
     "timeWeek": 1834,
@@ -46,7 +47,8 @@
       "2026-07-31": 199,
       "2026-09-18": 787,
       "2026-10-27": 608,
-      "2026-12-17": 373
+      "2026-12-17": 373,
+      "2026-12-23": 15
     }
   },
   {
@@ -54,11 +56,11 @@
     "url": "https://sbcgs1.aralinks.net",
     "icon": "https://icons.duckduckgo.com/ip3/sbcgs1.aralinks.net.ico",
     "slug": "sbc-gs-1",
-    "status": "up",
+    "status": "down",
     "uptime": "99.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.35%",
-    "uptimeMonth": "99.16%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "96.25%",
+    "uptimeMonth": "99.14%",
     "uptimeYear": "99.07%",
     "time": 1770,
     "timeDay": 1470,
@@ -69,7 +71,8 @@
       "2026-07-31": 194,
       "2026-09-18": 787,
       "2026-10-27": 603,
-      "2026-12-17": 368
+      "2026-12-17": 368,
+      "2026-12-23": 10
     }
   },
   {
@@ -78,11 +81,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sbcgs2.aralinks.net.ico",
     "slug": "sbc-gs-2",
     "status": "down",
-    "uptime": "97.97%",
-    "uptimeDay": "10.98%",
-    "uptimeWeek": "83.68%",
-    "uptimeMonth": "96.24%",
-    "uptimeYear": "97.97%",
+    "uptime": "97.90%",
+    "uptimeDay": "0.27%",
+    "uptimeWeek": "82.15%",
+    "uptimeMonth": "95.89%",
+    "uptimeYear": "97.90%",
     "time": 1791,
     "timeDay": 601,
     "timeWeek": 1568,
@@ -96,7 +99,7 @@
       "2026-09-29": 395,
       "2026-10-27": 598,
       "2026-12-17": 364,
-      "2026-12-23": 266,
+      "2026-12-23": 421,
       "2026-12-22": 1015
     }
   },
@@ -105,9 +108,9 @@
     "url": "https://sbcshs.aralinks.net",
     "icon": "https://icons.duckduckgo.com/ip3/sbcshs.aralinks.net.ico",
     "slug": "sbc-shs",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "96.44%",
     "uptimeMonth": "99.18%",
     "uptimeYear": "99.09%",
@@ -120,7 +123,8 @@
       "2026-07-31": 185,
       "2026-09-18": 786,
       "2026-10-27": 593,
-      "2026-12-17": 359
+      "2026-12-17": 359,
+      "2026-12-23": 0
     }
   }
 ]
